@@ -8,9 +8,14 @@
 
 I build and study backend systems with a focus on **Java, Spring Boot, distributed systems, reliability, and application security**.
 
-[![GitHub](./assets/images/badge/GitHub-abimanneth-181717.svg)](https://github.com/abimanneth)
-
-[![LinkedIn](./assets/images/badge/LinkedIn-Connect-0A66C2.svg)](https://www.linkedin.com/in/abimanneth/)
+<p align="center">
+  <a href="https://github.com/abimanneth">
+    <img src="./assets/images/badge/GitHub-abimanneth-181717.svg" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/abimanneth">
+    <img src="./assets/images/badge/LinkedIn-Connect-0A66C2.svg" alt="LinkedIn">
+  </a>
+</p>
 
 </div>
 
