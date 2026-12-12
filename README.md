@@ -42,3 +42,32 @@ I build and study backend systems with a focus on **Java, Spring Boot, distribut
 | [java-stream](https://github.com/abimanneth/java-stream) | Advanced Java Stream API practice |
 | Payment Provider Architecture | Payment orchestration, idempotency, provider adapters, webhooks, and security design *(architecture lab)* |
 | Secure Microservices Lab | Certificate Authority, PKCS12 keystores, truststores, TLS/mTLS, and Spring Boot service communication *(hands-on learning lab)* |
+
+> More project links and architecture write-ups will be added as repositories are published and documented.
+
+## 📦 Maven Projects & Libraries
+
+### MiniLabX Weather SDK
+
+A reusable Java weather SDK project.
+
+- **Source repository:** [github.com/minilabx/weather-sdk](https://github.com/minilabx/weather-sdk)
+- **Maven coordinates:**
+  ```xml
+  <dependency>
+      <groupId>io.github.minilabx</groupId>
+      <artifactId>weather-sdk</artifactId>
+      <version>1.0.0</version>
+  </dependency>
+  ```
+- **Maven publishing portal:** [Sonatype Central](https://central.sonatype.com/)
+
+> Check the artifact's publication status in Maven Central before presenting it as publicly available. The GitHub link above is the source repository.
+
+## 📚 Current Learning
+
+- Java concurrency and JVM production troubleshooting
+- Spring Boot production engineering and secure service-to-service communication
+- Kafka security and event-driven system design
+- Kubernetes operations and observability
+- OpenSSL and Java Keytool certificate management
