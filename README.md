@@ -40,28 +40,134 @@ Practical labs for securing Java/Spring Boot applications, service-to-service co
 
 ### Application & Service Security
 
-| Area | Technologies / Tools |
-|---|---|
-| TLS / SSL inspection | OpenSSL, `testssl.sh` |
-| Certificate and keystore management | Java Keytool, X.509, CA certificates, PKCS12, JKS |
-| Service-to-service security | TLS, mutual TLS (mTLS), keystores, truststores |
-| Application authentication | Spring Security, OAuth 2.0, OpenID Connect (OIDC), JWT |
-| Secrets management | HashiCorp Vault |
-| Redis security | Redis ACL users, passwords, TLS certificates, secure client connectivity |
-| Kafka security | Broker security configuration, authentication, TLS, authorization concepts |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="50%" align="center"><strong>🔐 Security Area</strong></th>
+      <th width="50%" align="center"><strong>🧰 Technologies & Tools</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" align="center"><strong>🌐 TLS / SSL Inspection</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white" alt="OpenSSL"/>
+        <img src="https://img.shields.io/badge/testssl.sh-34495E?style=for-the-badge" alt="testssl.sh"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>📜 Certificate & Keystore Management</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Java_Keytool-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Keytool"/>
+        <img src="https://img.shields.io/badge/X.509-355C7D?style=for-the-badge" alt="X.509"/>
+        <img src="https://img.shields.io/badge/PKCS12-5B4B8A?style=for-the-badge" alt="PKCS12"/>
+        <img src="https://img.shields.io/badge/JKS-566573?style=for-the-badge" alt="JKS"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>🔗 Service-to-Service Security</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/TLS-167D9A?style=for-the-badge" alt="TLS"/>
+        <img src="https://img.shields.io/badge/mTLS-0F766E?style=for-the-badge" alt="mTLS"/>
+        <img src="https://img.shields.io/badge/Keystore%20%26%20Truststore-475569?style=for-the-badge" alt="Keystores and truststores"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>🪪 Application Authentication</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+        <img src="https://img.shields.io/badge/OAuth_2.0-3C3C3D?style=for-the-badge" alt="OAuth 2.0"/>
+        <img src="https://img.shields.io/badge/OIDC-5B4B8A?style=for-the-badge" alt="OpenID Connect"/>
+        <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>🔑 Secrets Management</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/HashiCorp_Vault-000000?style=for-the-badge&logo=vault&logoColor=white" alt="HashiCorp Vault"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>🧱 Redis Security</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Redis_ACL-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis ACL"/>
+        <img src="https://img.shields.io/badge/TLS_Certificates-167D9A?style=for-the-badge" alt="TLS certificates"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>📨 Kafka Security</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka"/>
+        <img src="https://img.shields.io/badge/Authentication-475569?style=for-the-badge" alt="Authentication"/>
+        <img src="https://img.shields.io/badge/TLS%20%2F%20Authorization-0F766E?style=for-the-badge" alt="TLS and authorization"/>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ### Software Supply Chain & Vulnerability Scanning
 
-| Security activity | Tools |
-|---|---|
-| Dependency and vulnerability scanning | Grype, OWASP Dependency-Check |
-| Software bill of materials (SBOM) | Syft, CycloneDX |
-| Build and dependency controls | Maven Enforcer |
-| Container image scanning | Grype |
-| Source-code security | Semgrep, CodeQL |
-| Secret scanning | Gitleaks |
-| API security testing | OWASP ZAP |
-| Kubernetes security assessment | kube-bench |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="50%" align="center"><strong>🛡️ Security Activity</strong></th>
+      <th width="50%" align="center"><strong>🔎 Tools</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" align="center"><strong>📦 Dependency & Vulnerability Scanning</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Grype-5B4B8A?style=for-the-badge" alt="Grype"/>
+        <img src="https://img.shields.io/badge/OWASP_Dependency--Check-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP Dependency-Check"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>📋 Software Bill of Materials (SBOM)</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Syft-34495E?style=for-the-badge" alt="Syft"/>
+        <img src="https://img.shields.io/badge/CycloneDX-1565C0?style=for-the-badge" alt="CycloneDX"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>⚙️ Build & Dependency Controls</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Maven_Enforcer-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven Enforcer"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>🐳 Container Image Scanning</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Grype-5B4B8A?style=for-the-badge" alt="Grype"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>💻 Source-Code Security</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Semgrep-23A889?style=for-the-badge" alt="Semgrep"/>
+        <img src="https://img.shields.io/badge/CodeQL-181717?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>🔐 Secret Scanning</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Gitleaks-34495E?style=for-the-badge" alt="Gitleaks"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>🧪 API Security Testing</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center"><strong>☸️ Kubernetes Security Assessment</strong></td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/kube--bench-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="kube-bench"/>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 > Tool names describe the security toolset being explored. Individual tools should be represented as hands-on skills only when there is a corresponding lab, scan, configuration, or result to demonstrate.
 
