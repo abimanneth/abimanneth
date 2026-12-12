@@ -142,10 +142,13 @@ Practical work focused on diagnosing slow services, JVM behaviour, resource usag
 
 <table width="100%">
   <colgroup><col width="50%"><col width="50%"></colgroup>
-  <tr>
-    <th width="50%">Purpose</th>
-    <th width="50%">Tools</th>
-  </tr>
+  <thead>
+    <tr>
+      <th align="center">Purpose</th>
+      <th align="center">Tools</th>
+    </tr>
+  </thead>
+  <tbody>
   <tr>
     <td width="50%">JVM process and runtime diagnostics</td>
     <td width="50%"><code>jcmd</code>, <code>jstat</code></td>
@@ -170,6 +173,7 @@ Practical work focused on diagnosing slow services, JVM behaviour, resource usag
     <td width="50%">CPU and allocation profiling</td>
     <td width="50%">async-profiler</td>
   </tr>
+  </tbody>
 </table>
 
 
@@ -177,10 +181,13 @@ Practical work focused on diagnosing slow services, JVM behaviour, resource usag
 
 <table width="100%">
   <colgroup><col width="50%"><col width="50%"></colgroup>
-  <tr>
-    <th width="50%">Purpose</th>
-    <th width="50%">Tools</th>
-  </tr>
+    <thead>
+    <tr>
+      <th align="center">Purpose</th>
+      <th align="center">Tools</th>
+    </tr>
+  </thead>
+  <tbody>
   <tr>
     <td width="50%">Load and stress testing</td>
     <td width="50%">Apache JMeter</td>
@@ -209,6 +216,7 @@ Practical work focused on diagnosing slow services, JVM behaviour, resource usag
     <td width="50%">Kubernetes workload investigation</td>
     <td width="50%"><code>kubectl</code>, Minikube, Podman</td>
   </tr>
+  </tbody>
 </table>
 
 
